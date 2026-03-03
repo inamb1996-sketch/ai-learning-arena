@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Course</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="course-body">
+
+  <div class="course-wrapper">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+      <button id="logoutBtn" class="logout-btn" onclick="logout()">Logout</button>
+
+      <div class="xp-box">
+        ⭐ XP: <span id="xpPoints">0</span>
+      </div>
+    </div>
+
+    <!-- TITLE -->
+    <h2 id="courseTitle" class="level-title"></h2>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-container">
+      <div id="progressBar"></div>
+    </div>
+
+    <!-- LESSON CONTENT -->
+    <div id="lessonContent" class="lesson-box"></div>
+    <div class="quiz-heading">
+  🧠 Ab Dekhte Hain Aapne Kya Seekha!
+  <p>Chhota sa test hai — try kijiye 😊</p>
+</div>
+
+
+    <!-- QUIZ -->
+    <div class="quiz-box">
+      <h3 id="questionText"></h3>
+      <div id="quizArea"></div>
+    </div>
+
+
+    <!-- NEXT BUTTON -->
+    <button id="nextBtn" class="next-btn" onclick="nextLesson()" disabled>
+      Next Level 🚀
+    </button>
+
+  </div>
+
+  <!-- PREMIUM POPUP -->
+  <div id="premiumPopup" class="premium-popup">
+    <div class="popup-box">
+        <span class="close-popup" onclick="closePremiumPopup()">✖</span>
+
+      <h2>🚀 Aage Badhne Ke Liye</h2>
+      <p>
+        Level 2 complete! 
+      </p>
+      <p>
+        Next Level unlock karne ke liye  
+        course kharide ya subscription le.
+      </p>
+
+      <input type="text" id="userPhone" placeholder="Apna Mobile Number Dale">
+
+      <button onclick="sendToWhatsApp()">WhatsApp Kare</button>
+    </div>
+  </div>
+
+  <!-- AUDIO -->
+  <audio id="correctSound" src="https://www.soundjay.com/buttons/sounds/button-4.mp3"></audio>
+
+  <!-- SCRIPTS -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+<h2>🏆 Leaderboard</h2>
+<div id="board"></div>
+
+<script>
+let leaderboard = JSON.parse(localStorage.getItem("leaderboard")) || [];
+let html = "";
+leaderboard.forEach(player => {
+  html += `<p>${player.name} - ${player.score} XP</p>`;
+});
+document.getElementById("board").innerHTML = html;
+</script>
